@@ -1,7 +1,5 @@
 # 코드 작성 규칙
-
-<aside>
-<img src="/icons/info-alternate_blue.svg" alt="/icons/info-alternate_blue.svg" width="40px" /> **컨벤션이 필요한 이유**
+**컨벤션이 필요한 이유**
 
 ---
 
